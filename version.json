@@ -2,6 +2,8 @@
   "versionCode": 14,
   "versionName": "2.5.0",
   "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.0/SaveFlow.apk",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.0/SaveFlow-32bit.apk",
+  "versionCode32": 15,
+  "versionName32": "2.5.1",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1-32bit/SaveFlow-32bit.apk",
   "notes": "Save Flow v2.5.0: Share-to-SaveFlow, WhatsApp Status Saver, Ad-Blocker, Built-in Player, Private Vault, Auto-Resume & Dual APK."
 }
