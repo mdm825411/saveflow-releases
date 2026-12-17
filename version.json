@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6.1",
-  "versionCode32": 17,
-  "versionName32": "2.6.1",
-  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.6.1/SaveFlow.apk",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.6.1/SaveFlow-32bit.apk",
-  "notes": "Save Flow v2.6.1: Fixed fullscreen landscape rotation bug (no reload / clean portrait return) & prioritized cookies for faster 1-shot YouTube downloads."
+  "versionCode": 18,
+  "versionName": "2.7.0",
+  "versionCode32": 18,
+  "versionName32": "2.7.0",
+  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.7.0/SaveFlow.apk",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.7.0/SaveFlow-32bit.apk",
+  "notes": "Save Flow v2.7.0: Centered Player + Landscape button, Download History thumbnails & MB size, Private Vault Pictures/Videos grid + Gallery + picker & Restore to Gallery, and instant GitHub API update checker."
 }
