@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.1",
-  "versionCode32": 15,
-  "versionName32": "2.5.1",
-  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1/SaveFlow.apk",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1/SaveFlow-32bit.apk",
-  "notes": "Save Flow v2.5.1: Fixed 'Waiting for network' issue, smoother YouTube stream retry, IPv4 & timeout improvements (64-bit + 32-bit)."
+  "versionCode": 16,
+  "versionName": "2.6.0",
+  "versionCode32": 16,
+  "versionName32": "2.6.0",
+  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.6.0/SaveFlow.apk",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.6.0/SaveFlow-32bit.apk",
+  "notes": "Save Flow v2.6.0: Fullscreen video playback, Vault Forgot PIN recovery, Instant Update Check, format-fallback fix & active user analytics."
 }
