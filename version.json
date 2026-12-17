@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.0/SaveFlow.apk",
+  "versionCode": 15,
+  "versionName": "2.5.1",
   "versionCode32": 15,
   "versionName32": "2.5.1",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1-32bit/SaveFlow-32bit.apk",
-  "notes": "Save Flow v2.5.0: Share-to-SaveFlow, WhatsApp Status Saver, Ad-Blocker, Built-in Player, Private Vault, Auto-Resume & Dual APK."
+  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1/SaveFlow.apk",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.5.1/SaveFlow-32bit.apk",
+  "notes": "Save Flow v2.5.1: Fixed 'Waiting for network' issue, smoother YouTube stream retry, IPv4 & timeout improvements (64-bit + 32-bit)."
 }
