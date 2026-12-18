@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8.0",
-  "versionCode32": 20,
-  "versionName32": "2.8.0",
-  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.0/SaveFlow.apk",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.0/SaveFlow-32bit.apk",
-  "notes": "Save Flow v2.8.0: YouTube-style fullscreen icon above SeekBar, Back press exits landscape to portrait cleanly, sharper Vault photo & video thumbnails (no black/lock placeholders), and clearer Vault tab labels."
+  "versionCode": 21,
+  "versionName": "2.8.1",
+  "versionCode32": 21,
+  "versionName32": "2.8.1",
+  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.1/SaveFlow.apk",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.1/SaveFlow-32bit.apk",
+  "notes": "Save Flow v2.8.1: YouTube-style fullscreen icon above SeekBar, Back press exits landscape to portrait cleanly, sharper Vault photo & video thumbnails (no black/lock placeholders), and clearer Vault tab labels."
 }
