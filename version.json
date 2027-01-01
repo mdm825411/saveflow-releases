@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "2.8.8",
-  "versionCode32": 28,
-  "versionName32": "2.8.8",
-  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.8/SaveFlow.apk",
-  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.8/SaveFlow-32bit.apk",
-  "notes": "Fixed long video downloads on YouTube and other social media: added automatic per-chunk/stream retry with resume, reduced YouTube parallel chunk throttling (8\u21924 threads), stopped resetting progress to 0% when switching to backup engine, prevented false 'Waiting for network' freezes during server resets, and raised yt-dlp retry limits. Includes all v2.8.7 AI SRT & release-note sync features."
+  "versionCode": 29,
+  "versionName": "2.8.9",
+  "versionCode32": 29,
+  "versionName32": "2.8.9",
+  "apkUrl": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.9/SaveFlow.apk",
+  "apkUrl32": "https://github.com/mdm825411/saveflow-releases/releases/download/v2.8.9/SaveFlow-32bit.apk",
+  "notes": "Fixed YouTube 'unable to download' / HTTP 403 errors: replaced removed android_vr client with smart fallback (nightly default no-cookie -> cookies -> android -> web_embedded,web,tv), switched YouTube audio fast-path to single-stream retry, lowered video parallel threads (4\u21922), improved yt-dlp audio selection, and expanded error text display to 4 lines. Includes all v2.8.8 & v2.8.7 fixes."
 }
